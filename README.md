@@ -42,64 +42,124 @@ It was created as a creative way to practice **Bash scripting and Linux terminal
 
 ## ⚙️ Installation
 
-Before running the project, make sure **Figlet** and **Lolcat** are installed.
+Before running the project, make sure **Figlet** and **Lolcat** are installed on your Linux system.
 
 ### Install Figlet
 
 ```bash
 sudo apt install figlet
-Install Lolcat
+```
+
+### Install Lolcat
+
+```bash
 sudo apt install lolcat
-🚀 How to Run
-1️⃣ Clone the Repository
+```
+
+---
+
+## 🚀 How to Run
+
+### 1️⃣ Clone the Repository
+
+```bash
 git clone https://github.com/dikshitaaa/happy_new_year.git
-2️⃣ Navigate to the Project
+```
+
+### 2️⃣ Navigate to the Project
+
+```bash
 cd happy_new_year
-3️⃣ Make the Script Executable
+```
+
+### 3️⃣ Make the Script Executable
+
+```bash
 chmod +x newyear.sh
-4️⃣ Run the Script 🎉
+```
+
+### 4️⃣ Run the Script 🎉
+
+```bash
 ./newyear.sh
+```
 
-Once executed, the script displays a countdown followed by a colorful HAPPY NEW YEAR 2026 terminal animation.
+Once executed, the script displays a countdown followed by a colorful **HAPPY NEW YEAR 2026** terminal animation.
 
-📸 Project Preview
-<p align="center"> <img src="newyear.png" width="85%" alt="Happy New Year 2026 Bash Project"> </p>
-🧠 What I Learned
+---
 
-Building this project helped me strengthen my understanding of Linux and Bash scripting.
+## 📸 Project Preview
 
-🔹 Bash & Linux
-Writing and executing Bash scripts
-Using conditional statements and for loops
-Working with Linux terminal commands
-Managing file permissions using chmod
-🔹 Terminal Tools
-Using command -v to check whether required commands are installed
-Using Figlet to create ASCII-style text
-Using Lolcat to add colorful terminal output
-Using sleep to create simple text animations
-🔹 Problem Solving
-Adding dependency checks before running the script
-Handling missing command-line tools
-Structuring a Bash script into clear and reusable sections
-📂 Project Structure
+<p align="center">
+  <img src="newyear.png" width="85%" alt="Happy New Year 2026 Bash Project">
+</p>
+
+---
+
+## 🧠 What I Learned
+
+Building this project helped me strengthen my understanding of **Linux and Bash scripting**.
+
+### 🔹 Bash & Linux
+
+- Writing and executing Bash scripts
+- Using conditional statements and `for` loops
+- Working with Linux terminal commands
+- Managing file permissions using `chmod`
+
+### 🔹 Terminal Tools
+
+- Using `command -v` to check whether required commands are installed
+- Using **Figlet** to create ASCII-style text
+- Using **Lolcat** to add colorful terminal output
+- Using `sleep` to create simple text animations
+
+### 🔹 Problem Solving
+
+- Adding dependency checks before running the script
+- Handling missing command-line tools
+- Structuring a Bash script into clear sections
+
+---
+
+## 📂 Project Structure
+
+```text
 happy_new_year/
 │
-├── newyear.sh       # Main Bash script
-├── newyear.png      # Project screenshot
-└── README.md        # Project documentation
-🎯 Project Highlights
+├── newyear.sh
+├── newyear.png
+└── README.md
+```
 
-✨ Simple Bash scripting project
-🐧 Built and tested on Linux
-🎨 Colorful terminal output
-⏳ Countdown animation
-🔤 ASCII-art New Year greeting
-🛠️ Practical use of Linux command-line tools
+---
 
-👩‍💻 Author
-Dikshita
+## 🎯 Project Highlights
 
-BTech CSE Student • Linux & Technology Explorer • Project Builder
+✨ Bash scripting project  
+🐧 Built and tested on Linux  
+🎨 Colorful terminal output  
+⏳ Countdown animation  
+🔤 ASCII-art New Year greeting  
+🛠️ Linux command-line tools
 
+---
+
+## 👩‍💻 Author
+
+### Dikshita
+
+**BTech CSE Student • Linux & Technology Explorer • Project Builder**
+
+<p align="center">
+  <a href="https://github.com/dikshitaaa">
+    <img src="https://img.shields.io/badge/GitHub-dikshitaaa-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+</p>
+
+---
+
+<p align="center">
+  ✨ Learn • Build • Experiment • Grow 🚀
+</p>
 <p> <a href="https://github.com/dikshitaaa"> <img src="https://img.shields.io/badge/GitHub-dikshitaaa-181717?style=for-the-badge&logo=github&logoColor=white"> </a> </p>
