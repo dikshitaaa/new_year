@@ -1,157 +1,105 @@
-<div align="center">
+# 🎉 Happy New Year 2026 — Bash Terminal Project
 
-# 🎉 Happy New Year 2026
+![Bash](https://img.shields.io/badge/Bash-Scripting-121011?logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-000000?logo=linux&logoColor=white)
+![Figlet](https://img.shields.io/badge/Figlet-Terminal%20Tool-blue)
+![Lolcat](https://img.shields.io/badge/Lolcat-Terminal%20Colors-purple)
 
-### ✨ A colorful New Year greeting built with Bash & Linux Terminal
+## 📌 Overview
 
-<p>
-  <img src="https://img.shields.io/badge/Bash-Scripting-121011?style=for-the-badge&logo=gnubash&logoColor=white">
-  <img src="https://img.shields.io/badge/Linux-Terminal-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-  <img src="https://img.shields.io/badge/Figlet-ASCII%20Art-8B5CF6?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Lolcat-Colorful%20Output-EC4899?style=for-the-badge">
-</p>
+**Happy New Year 2026** is a fun terminal-based Bash scripting project created using **Linux, Bash, Figlet, and Lolcat**.
 
-</div>
+The script displays an animated New Year greeting with a countdown, colorful terminal text, ASCII-art headings, and a personalized message.
 
----
-
-## 🌟 About The Project
-
-**Happy New Year 2026** is a fun and interactive **Bash terminal project** created to practice Linux commands, shell scripting, loops, conditions, terminal tools, and simple text animations.
-
-When executed, the script creates a small New Year celebration directly inside the Linux terminal 🎊
-
-It starts with a countdown and then displays a colorful **HAPPY NEW YEAR 2026** message along with a personalized greeting.
+It was created as a creative way to practice **Bash scripting and Linux terminal commands**.
 
 ---
 
-## 🎬 What Happens When You Run It?
+## ✨ Features
 
-```text
-⏳ New Year loading...
+- ⏳ 5-second New Year countdown
+- 🎨 Colorful terminal output using **Lolcat**
+- 🖥️ Large ASCII text using **Figlet**
+- 🎉 Animated New Year greeting
+- 📅 Displays **2026**
+- 💻 Personalized developer message
+- 🐧 Built and executed on Linux
+- 🔍 Automatically checks whether `lolcat` and `figlet` are installed
 
-5...
-4...
-3...
-2...
-1...
+---
 
-        ██╗  ██╗ █████╗ ██████╗ ██████╗ ██╗   ██╗
-        ... HAPPY NEW YEAR ...
+## 🛠️ Technologies Used
 
-                    2026
+| Technology | Purpose |
+|------------|---------|
+| **Bash** | Scripting and automation |
+| **Linux** | Execution environment |
+| **Figlet** | ASCII-art text |
+| **Lolcat** | Colorful terminal output |
+| **Sleep** | Animation and timing |
 
-     Wishing you success, learning & growth ✨
+---
 
-     Built using Linux, Bash & Terminal tools
+## ⚙️ Installation
 
-     Cyber Security Learner | BTech CSE
+Before running the project, make sure **Figlet** and **Lolcat** are installed.
 
-                    — Dikshita
+### Install Figlet
 
-     Keep Learning | Keep Building | Keep Growing 🚀
-✨ Features
-Feature	Description
-⏳ Countdown	Displays a 5-second countdown before the celebration
-🎨 Colorful Output	Uses Lolcat for colorful terminal text
-🔤 ASCII Art	Uses Figlet to create large text
-🎉 New Year Greeting	Displays a personalized 2026 greeting
-⏱️ Text Animation	Uses timed delays for a simple animated effect
-🔍 Tool Checking	Automatically checks if Figlet and Lolcat are installed
-🐧 Linux Based	Designed and executed in a Linux terminal
-🛠️ Built With
-<p align="center">
+```bash
+sudo apt install figlet
+Install Lolcat
+sudo apt install lolcat
+🚀 How to Run
+1️⃣ Clone the Repository
+git clone https://github.com/dikshitaaa/happy_new_year.git
+2️⃣ Navigate to the Project
+cd happy_new_year
+3️⃣ Make the Script Executable
+chmod +x newyear.sh
+4️⃣ Run the Script 🎉
+./newyear.sh
 
-Bash • Linux • Figlet • Lolcat
-
-</p>
-🔹 Bash
-
-Used to create the script logic, loops, conditions and terminal commands.
-
-🔹 Figlet
-
-Used to generate large ASCII-style text for the New Year heading.
-
-🔹 Lolcat
-
-Used to add colorful output to the terminal.
-
-🔹 Sleep
-
-Used to create delays and give the script an animated feel.
+Once executed, the script displays a countdown followed by a colorful HAPPY NEW YEAR 2026 terminal animation.
 
 📸 Project Preview
-<p align="center"> <img src="newyear.png" width="85%" alt="Happy New Year 2026 Terminal Output"> </p>
-🚀 Getting Started
-1. Clone the repository
-git clone https://github.com/dikshitaaa/happy_new_year.git
-2. Open the project
-cd happy_new_year
-3. Install the required tools
+<p align="center"> <img src="newyear.png" width="85%" alt="Happy New Year 2026 Bash Project"> </p>
+🧠 What I Learned
 
-Install Figlet:
+Building this project helped me strengthen my understanding of Linux and Bash scripting.
 
-sudo apt install figlet
-
-Install Lolcat:
-
-sudo apt install lolcat
-4. Give execution permission
-chmod +x newyear.sh
-5. Run the project 🎉
-./newyear.sh
-🔍 How It Works
-
-The script follows a simple flow:
-
-Start
-  ↓
-Clear Terminal
-  ↓
-Check Lolcat
-  ↓
-Check Figlet
-  ↓
-5 → 4 → 3 → 2 → 1
-  ↓
-Display HAPPY NEW YEAR
-  ↓
-Display 2026
-  ↓
-Display Personalized Messages
-  ↓
-Keep Learning 🚀
-📚 What I Learned
-
-Building this project helped me practice:
-
-🐧 Linux terminal usage
-📝 Bash scripting
-🔄 for loops
-🔎 Checking installed commands with command -v
-📂 File permissions with chmod
-⏱️ Using sleep for timing
-🎨 Working with terminal utilities
-💻 Running and testing shell scripts
-📁 Project Structure
+🔹 Bash & Linux
+Writing and executing Bash scripts
+Using conditional statements and for loops
+Working with Linux terminal commands
+Managing file permissions using chmod
+🔹 Terminal Tools
+Using command -v to check whether required commands are installed
+Using Figlet to create ASCII-style text
+Using Lolcat to add colorful terminal output
+Using sleep to create simple text animations
+🔹 Problem Solving
+Adding dependency checks before running the script
+Handling missing command-line tools
+Structuring a Bash script into clear and reusable sections
+📂 Project Structure
 happy_new_year/
 │
 ├── newyear.sh       # Main Bash script
 ├── newyear.png      # Project screenshot
 └── README.md        # Project documentation
-💭 Why I Built This
+🎯 Project Highlights
 
-Sometimes learning Linux doesn't have to be boring. 😄
-
-I wanted to create a small project that combines Bash scripting + Linux terminal tools into something fun while practicing the fundamentals of shell scripting.
+✨ Simple Bash scripting project
+🐧 Built and tested on Linux
+🎨 Colorful terminal output
+⏳ Countdown animation
+🔤 ASCII-art New Year greeting
+🛠️ Practical use of Linux command-line tools
 
 👩‍💻 Author
 Dikshita
 
-BTech CSE Student | Tech Explorer | Project Builder
+BTech CSE Student • Linux & Technology Explorer • Project Builder
 
-<p> <a href="https://github.com/dikshitaaa"> <img src="https://img.shields.io/badge/GitHub-dikshitaaa-181717?style=for-the-badge&logo=github"> </a> </p>
-<div align="center">
-⭐ Keep Learning • Keep Building • Keep Growing 🚀
-</div> ```
+<p> <a href="https://github.com/dikshitaaa"> <img src="https://img.shields.io/badge/GitHub-dikshitaaa-181717?style=for-the-badge&logo=github&logoColor=white"> </a> </p>
