@@ -90,10 +90,17 @@ Once executed, the script displays a countdown followed by a colorful **HAPPY NE
 
 ## 📸 Project Preview
 
+### ⏳ New Year Countdown
+
 <p align="center">
-  <img src="newyear.png" width="85%" alt="Happy New Year 2026 Bash Project">
+  <img src="./countdown.png" width="75%" alt="New Year Countdown">
 </p>
 
+### 🎉 Final New Year Greeting
+
+<p align="center">
+  <img src="./newyear.png" width="85%" alt="Happy New Year 2026 Terminal Output">
+</p>
 ---
 
 ## 🧠 What I Learned
