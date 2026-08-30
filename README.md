@@ -1,92 +1,157 @@
-# 🎉 Happy New Year 2026 — Bash Terminal Project
+<div align="center">
 
-![Bash](https://img.shields.io/badge/Bash-Scripting-121011?logo=gnubash&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-000000?logo=linux&logoColor=white)
-![Figlet](https://img.shields.io/badge/Figlet-Terminal%20Tool-blue)
-![Lolcat](https://img.shields.io/badge/Lolcat-Terminal%20Colors-purple)
+# 🎉 Happy New Year 2026
 
-## 📌 Overview
+### ✨ A colorful New Year greeting built with Bash & Linux Terminal
 
-**Happy New Year 2026** is a fun terminal-based Bash scripting project created using **Linux, Bash, Figlet, and Lolcat**.
+<p>
+  <img src="https://img.shields.io/badge/Bash-Scripting-121011?style=for-the-badge&logo=gnubash&logoColor=white">
+  <img src="https://img.shields.io/badge/Linux-Terminal-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+  <img src="https://img.shields.io/badge/Figlet-ASCII%20Art-8B5CF6?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Lolcat-Colorful%20Output-EC4899?style=for-the-badge">
+</p>
 
-The script displays an animated New Year greeting with a countdown, colorful terminal text, ASCII-art headings, and a personalized message.
-
-It was created as a creative way to practice **Bash scripting and Linux terminal commands**.
-
----
-
-## ✨ Features
-
-- ⏳ 5-second New Year countdown
-- 🎨 Colorful terminal output using **Lolcat**
-- 🖥️ Large ASCII text using **Figlet**
-- 🎉 Animated New Year greeting
-- 📅 Displays **2026**
-- 💻 Personalized developer message
-- 🐧 Built and executed on Linux
-- 🔍 Automatically checks whether `lolcat` and `figlet` are installed
+</div>
 
 ---
 
-## 🛠️ Technologies Used
+## 🌟 About The Project
 
-| Technology | Purpose |
-|------------|---------|
-| **Bash** | Scripting and automation |
-| **Linux** | Execution environment |
-| **Figlet** | ASCII-art text |
-| **Lolcat** | Colorful terminal output |
-| **Sleep** | Animation and timing |
+**Happy New Year 2026** is a fun and interactive **Bash terminal project** created to practice Linux commands, shell scripting, loops, conditions, terminal tools, and simple text animations.
+
+When executed, the script creates a small New Year celebration directly inside the Linux terminal 🎊
+
+It starts with a countdown and then displays a colorful **HAPPY NEW YEAR 2026** message along with a personalized greeting.
 
 ---
 
-## ⚙️ Requirements
+## 🎬 What Happens When You Run It?
 
-Make sure the following are installed:
+```text
+⏳ New Year loading...
 
-- Linux / Kali Linux
-- Bash
-- Figlet
-- Lolcat
+5...
+4...
+3...
+2...
+1...
 
-### Install Figlet
+        ██╗  ██╗ █████╗ ██████╗ ██████╗ ██╗   ██╗
+        ... HAPPY NEW YEAR ...
 
-```bash
-sudo apt install figlet
-Install Lolcat
-sudo apt install lolcat
-🚀 How to Run
+                    2026
+
+     Wishing you success, learning & growth ✨
+
+     Built using Linux, Bash & Terminal tools
+
+     Cyber Security Learner | BTech CSE
+
+                    — Dikshita
+
+     Keep Learning | Keep Building | Keep Growing 🚀
+✨ Features
+Feature	Description
+⏳ Countdown	Displays a 5-second countdown before the celebration
+🎨 Colorful Output	Uses Lolcat for colorful terminal text
+🔤 ASCII Art	Uses Figlet to create large text
+🎉 New Year Greeting	Displays a personalized 2026 greeting
+⏱️ Text Animation	Uses timed delays for a simple animated effect
+🔍 Tool Checking	Automatically checks if Figlet and Lolcat are installed
+🐧 Linux Based	Designed and executed in a Linux terminal
+🛠️ Built With
+<p align="center">
+
+Bash • Linux • Figlet • Lolcat
+
+</p>
+🔹 Bash
+
+Used to create the script logic, loops, conditions and terminal commands.
+
+🔹 Figlet
+
+Used to generate large ASCII-style text for the New Year heading.
+
+🔹 Lolcat
+
+Used to add colorful output to the terminal.
+
+🔹 Sleep
+
+Used to create delays and give the script an animated feel.
+
+📸 Project Preview
+<p align="center"> <img src="newyear.png" width="85%" alt="Happy New Year 2026 Terminal Output"> </p>
+🚀 Getting Started
 1. Clone the repository
 git clone https://github.com/dikshitaaa/happy_new_year.git
-2. Enter the project directory
+2. Open the project
 cd happy_new_year
-3. Give execution permission
+3. Install the required tools
+
+Install Figlet:
+
+sudo apt install figlet
+
+Install Lolcat:
+
+sudo apt install lolcat
+4. Give execution permission
 chmod +x newyear.sh
-4. Run the script
+5. Run the project 🎉
 ./newyear.sh
-📸 Screenshot
-<p align="center"> <img src="newyear.png" width="80%" alt="Happy New Year Bash Project"> </p>
-💡 What I Learned
+🔍 How It Works
 
-While building this project, I practiced:
+The script follows a simple flow:
 
-Bash scripting basics
-Conditional statements
-for loops
-Command checking using command -v
-Terminal commands
-File permissions using chmod
-Using external Linux tools
-Adding delays and simple animations
-Running shell scripts in a Linux environment
-📂 Project Structure
+Start
+  ↓
+Clear Terminal
+  ↓
+Check Lolcat
+  ↓
+Check Figlet
+  ↓
+5 → 4 → 3 → 2 → 1
+  ↓
+Display HAPPY NEW YEAR
+  ↓
+Display 2026
+  ↓
+Display Personalized Messages
+  ↓
+Keep Learning 🚀
+📚 What I Learned
+
+Building this project helped me practice:
+
+🐧 Linux terminal usage
+📝 Bash scripting
+🔄 for loops
+🔎 Checking installed commands with command -v
+📂 File permissions with chmod
+⏱️ Using sleep for timing
+🎨 Working with terminal utilities
+💻 Running and testing shell scripts
+📁 Project Structure
 happy_new_year/
 │
-├── newyear.sh
-├── newyear.png
-└── README.md
-👩‍💻 Author
+├── newyear.sh       # Main Bash script
+├── newyear.png      # Project screenshot
+└── README.md        # Project documentation
+💭 Why I Built This
 
+Sometimes learning Linux doesn't have to be boring. 😄
+
+I wanted to create a small project that combines Bash scripting + Linux terminal tools into something fun while practicing the fundamentals of shell scripting.
+
+👩‍💻 Author
 Dikshita
 
-BTech CSE Student | Linux & Technology Explorer
+BTech CSE Student | Tech Explorer | Project Builder
+
+<p> <a href="https://github.com/dikshitaaa"> <img src="https://img.shields.io/badge/GitHub-dikshitaaa-181717?style=for-the-badge&logo=github"> </a> </p>
+<div align="center">
+⭐ Keep Learning • Keep Building • Keep Growing 🚀
+</div> ```
